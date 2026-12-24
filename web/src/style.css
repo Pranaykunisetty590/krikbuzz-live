@@ -1,0 +1,311 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #081321;
+  color: #eef5ff;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 1080px;
+  margin: auto;
+  padding: 0 22px;
+}
+
+header {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #23354b;
+  gap: 12px;
+}
+
+.brand b {
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.brand b span {
+  color: #b8f34b;
+}
+
+.brand small {
+  display: block;
+  color: #8299b4;
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-top: 4px;
+}
+
+header i {
+  font-style: normal;
+  color: #b8f34b;
+  font-size: 12px;
+}
+
+.hero {
+  text-align: center;
+  margin: 28px 0;
+  padding: 30px;
+  border: 1px solid #2a4059;
+  border-radius: 20px;
+  background: radial-gradient(ellipse at top, #1b3a54, #0d1c2d);
+}
+
+.hero small {
+  color: #9cb2ca;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(26px, 5vw, 46px);
+  margin: 14px;
+}
+
+.hero em {
+  font-size: 15px;
+  color: #b8f34b;
+}
+
+.hero strong {
+  font-size: 58px;
+}
+
+.hero p {
+  color: #9cb2ca;
+}
+
+.flags {
+  font-size: 30px;
+  margin-top: 18px;
+}
+
+.flags span {
+  font-size: 11px;
+  color: #8299b4;
+  margin: 0 35px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.card {
+  background: #101f31;
+  border: 1px solid #263b54;
+  border-radius: 16px;
+  padding: 20px;
+  min-width: 0;
+}
+
+.card h2 {
+  font-size: 18px;
+  margin: 0 0 18px;
+}
+
+.card h2 small {
+  float: right;
+  color: #b8f34b;
+  font-size: 10px;
+}
+
+/* Ball-by-ball feed */
+.ball {
+  display: grid;
+  grid-template-columns: 52px 10px 32px minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 10px;
+  padding: 13px 0;
+  border-bottom: 1px solid #26384e;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.ball-over {
+  display: block;
+  color: #9cb2ca;
+  white-space: nowrap;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.ball-divider {
+  color: #60758d;
+  text-align: center;
+}
+
+.ball-runs {
+  display: block;
+  min-width: 32px;
+  text-align: center;
+  color: #b8f34b;
+  font-size: 14px;
+}
+
+.ball-commentary {
+  display: block;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: #eef5ff;
+}
+
+.ball-score {
+  display: block;
+  color: #91a7bf;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Inputs */
+input,
+select {
+  width: 100%;
+  background: #091625;
+  color: white;
+  border: 1px solid #314761;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 5px 0;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #b8f34b;
+}
+
+select {
+  cursor: pointer;
+}
+
+button {
+  background: #b8f34b;
+  color: #081321;
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 6px 4px 6px 0;
+}
+
+button:hover {
+  filter: brightness(1.08);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.alt {
+  background: #2b415b;
+  color: white;
+}
+
+.chat {
+  font-size: 13px;
+  border-bottom: 1px solid #273a51;
+  padding: 7px 0;
+  overflow-wrap: anywhere;
+}
+
+.chat b {
+  color: #b8f34b;
+}
+
+.send {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.send input {
+  flex: 1;
+  min-width: 0;
+}
+
+.notice {
+  background: #243a52;
+  padding: 12px;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.card p {
+  color: #b5c5d7;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #2a4059;
+  margin: 20px 0;
+}
+
+footer {
+  padding: 28px 0;
+  color: #b8f34b;
+  font-size: 12px;
+}
+
+footer span {
+  float: right;
+  color: #8299b4;
+}
+
+/* Mobile responsive */
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 0 13px;
+  }
+
+  .hero {
+    padding: 24px 10px;
+  }
+
+  .hero strong {
+    font-size: 48px;
+  }
+
+  .flags span {
+    margin: 0 15px;
+  }
+
+  .ball {
+    grid-template-columns: 44px 8px 30px minmax(0, 1fr);
+    column-gap: 8px;
+  }
+
+  .ball-score {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .card {
+    padding: 14px;
+  }
+
+  .ball {
+    grid-template-columns: 40px 7px 26px minmax(0, 1fr);
+    column-gap: 6px;
+    font-size: 11px;
+  }
+
+  .ball-runs {
+    min-width: 26px;
+  }
+}
